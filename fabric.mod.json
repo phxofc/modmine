@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora",
+  "version": "1.0.0",
+  "name": "Nanotraje Aurora",
+  "description": "Armadura de nanotecnologia com assistente ÍRIS.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["br.com.aurora.AuroraMod"],
+    "client": ["br.com.aurora.AuroraClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

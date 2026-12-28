@@ -1,0 +1,4 @@
+{ "layers": {
+  "humanoid": [ { "texture": "aurora:aurora" } ],
+  "humanoid_leggings": [ { "texture": "aurora:aurora" } ]
+} }
